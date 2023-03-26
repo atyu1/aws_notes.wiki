@@ -1,4 +1,4 @@
-#Choose database type
+# Choose database type
 Following questions can help to determine what to choose:
 - How often will the data be retrieved?
 - How fast should it be accessed?
@@ -8,3 +8,4 @@ Following questions can help to determine what to choose:
 - Will the ingested data be sent in batches or in real time?
 - How many users will be consuming the data?
 - How many simultaneous processes will there be for ingestion?
+- Do we need transactions support?
