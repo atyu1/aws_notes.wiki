@@ -9,3 +9,10 @@ Following questions can help to determine what to choose:
 - How many users will be consuming the data?
 - How many simultaneous processes will there be for ingestion?
 - Do we need transactions support?
+
+Following questins are good when doing deeper research:
+- How many users are expected?
+- How many transactions per day will occur?
+- How many records need to be stored?
+- Will there be more writes or reads?
+- How will the data need to be accessed (only by primary key, or by filtering, or some other way)?
