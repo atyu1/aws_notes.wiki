@@ -6,3 +6,4 @@
 1. [6] AWS re:Invent 2017: Deep Dive on Amazon S3 & Amazon Glacier Storage Management with (STG311) https://www.youtube.com/watch?v=SUWqDOnXeDw
 1. [6] AWS re:Invent 2017: Deep Dive on Amazon Relational Database Service (RDS) (DAT302) https://www.youtube.com/watch?v=TJxC-B9Q9tQ
 1. [6] AWS re:Invent 2017: Deep Dive: Using Hybrid Storage with AWS Storage Gateway to Solv (STG309) https://www.youtube.com/watch?v=9wgaV70FeaM
+1. [6] AWS re:Invent 2017: ElastiCache Deep Dive: Best Practices and Usage Patterns (DAT305) https://www.youtube.com/watch?v=_YYBdsuUq2M
