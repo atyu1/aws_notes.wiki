@@ -3,6 +3,8 @@
 1. [9] AWS re:Invent 2021 - Deep dive on Amazon Aurora https://www.youtube.com/watch?v=SEXbvl2oQGs
 1. [9] AWS re:Invent 2017: Networking Many VPCs: Transit and Shared Architectures (NET404) https://www.youtube.com/watch?v=KGKrVO9xlqI
 1. [8] Connect your network to AWS with hybrid connectivity solutions https://www.youtube.com/watch?v=uq8C-DmrKXc
+1. [8] AWS re:Inforce 2019: Managing Multi-Account AWS Environments Using AWS Organizations (FND314) https://www.youtube.com/watch?v=fxo67UeeN1A
+1. [?] AWS re:Inforce 2022 - AWS Identity and Access Management (IAM) deep dive (IAM301) https://www.youtube.com/watch?v=YMj33ToS8cI
 1. [7] AWS re:Invent 2022 - Multi-Region design patterns and best practices (ARC306) https://www.youtube.com/watch?v=ilgpzlE7Hds
 1. [7] AWS re:Invent 2017: Another Day, Another Billion Flows (NET405) https://www.youtube.com/watch?v=8gc2DgBqo9U
 1. [6] AWS re:Invent 2017: Deep Dive on Amazon S3 & Amazon Glacier Storage Management with (STG311) https://www.youtube.com/watch?v=SUWqDOnXeDw
@@ -10,3 +12,4 @@
 1. [6] AWS re:Invent 2017: Deep Dive: Using Hybrid Storage with AWS Storage Gateway to Solv (STG309) https://www.youtube.com/watch?v=9wgaV70FeaM
 1. [6] AWS re:Invent 2017: ElastiCache Deep Dive: Best Practices and Usage Patterns (DAT305) https://www.youtube.com/watch?v=_YYBdsuUq2M
 1. [6] AWS re:Invent 2017: Deep Dive into the New Network Load Balancer (NET304) https://www.youtube.com/watch?v=z0FBGIT1Ub4
+1. [6] AWS re:Invent 2022 - Simplify your existing workforce access with IAM Identity Center (SEC207) https://www.youtube.com/watch?v=TvQN4OdR_0Y
