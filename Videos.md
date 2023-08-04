@@ -1,5 +1,6 @@
 1. [10] Dive deep on AWS networking infrastructure (NET402) https://www.youtube.com/watch?v=HJNR_dX8g8c
 1. [10] AWS re:Invent 2021 - DynamoDB deep dive: Advanced design patterns https://www.youtube.com/watch?v=xfxBhvGpoa0
+1. [10] AWS re:Invent 2018: [REPEAT 1] Become an IAM Policy Master in 60 Minutes or Less (SEC316-R1) https://www.youtube.com/watch?v=YQsK4MtsELU
 1. [9] AWS re:Invent 2021 - Deep dive on Amazon Aurora https://www.youtube.com/watch?v=SEXbvl2oQGs
 1. [9] AWS re:Invent 2017: Networking Many VPCs: Transit and Shared Architectures (NET404) https://www.youtube.com/watch?v=KGKrVO9xlqI
 1. [8] Connect your network to AWS with hybrid connectivity solutions https://www.youtube.com/watch?v=uq8C-DmrKXc
@@ -9,9 +10,11 @@
 1. [7] AWS re:Invent 2022 - Multi-Region design patterns and best practices (ARC306) https://www.youtube.com/watch?v=ilgpzlE7Hds
 1. [7] AWS re:Invent 2017: Another Day, Another Billion Flows (NET405) https://www.youtube.com/watch?v=8gc2DgBqo9U
 1. [7] AWS re:Inforce 2022 - Security best practices with AWS IAM (IAM201) https://www.youtube.com/watch?v=SMjvtxXOXdU
+1. [7] AWS re:Invent 2017: Migrating Databases and Data Warehouses to the Cloud: Getting St (DAT317) https://www.youtube.com/watch?v=Y33TviLMBFY
 1. [6] AWS re:Invent 2017: Deep Dive on Amazon S3 & Amazon Glacier Storage Management with (STG311) https://www.youtube.com/watch?v=SUWqDOnXeDw
 1. [6] AWS re:Invent 2017: Deep Dive on Amazon Relational Database Service (RDS) (DAT302) https://www.youtube.com/watch?v=TJxC-B9Q9tQ
 1. [6] AWS re:Invent 2017: Deep Dive: Using Hybrid Storage with AWS Storage Gateway to Solv (STG309) https://www.youtube.com/watch?v=9wgaV70FeaM
 1. [6] AWS re:Invent 2017: ElastiCache Deep Dive: Best Practices and Usage Patterns (DAT305) https://www.youtube.com/watch?v=_YYBdsuUq2M
 1. [6] AWS re:Invent 2017: Deep Dive into the New Network Load Balancer (NET304) https://www.youtube.com/watch?v=z0FBGIT1Ub4
 1. [6] AWS re:Invent 2022 - Simplify your existing workforce access with IAM Identity Center (SEC207) https://www.youtube.com/watch?v=TvQN4OdR_0Y
+1. [5] AWS re:Invent 2017: How to Assess Your Organization's Readiness to Migrate at Scale (ENT211) https://www.youtube.com/watch?v=id-PY0GBHXA
