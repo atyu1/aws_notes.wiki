@@ -3,9 +3,12 @@
 1. [10] AWS re:Invent 2018: [REPEAT 1] Become an IAM Policy Master in 60 Minutes or Less (SEC316-R1) https://www.youtube.com/watch?v=YQsK4MtsELU
 1. [9] AWS re:Invent 2021 - Deep dive on Amazon Aurora https://www.youtube.com/watch?v=SEXbvl2oQGs
 1. [9] AWS re:Invent 2017: Networking Many VPCs: Transit and Shared Architectures (NET404) https://www.youtube.com/watch?v=KGKrVO9xlqI
+1. [8] AWS re:Invent 2017: Elastic Load Balancing Deep Dive and Best Practices (NET402) https://www.youtube.com/watch?v=9TwkMMogojY
 1. [8] Connect your network to AWS with hybrid connectivity solutions https://www.youtube.com/watch?v=uq8C-DmrKXc
 1. [8] AWS re:Invent 2017: Architecting Security and Governance Across a Multi-Account Stra (SID331) https://www.youtube.com/watch?v=71fD8Oenwxc
 1. [8] AWS re:Inforce 2019: Managing Multi-Account AWS Environments Using AWS Organizations (FND314) https://www.youtube.com/watch?v=fxo67UeeN1A
+1. [8] AWS re:Invent 2017: Scaling Up to Your First 10 Million Users (ARC201) https://www.youtube.com/watch?v=w95murBkYmU
+1. [8] AWS re:Invent 2017: Models of Availability (ARC321) https://www.youtube.com/watch?v=xc_PZ5OPXcc
 1. [7] AWS re:Inforce 2022 - AWS Identity and Access Management (IAM) deep dive (IAM301) https://www.youtube.com/watch?v=YMj33ToS8cI
 1. [7] AWS re:Invent 2022 - Multi-Region design patterns and best practices (ARC306) https://www.youtube.com/watch?v=ilgpzlE7Hds
 1. [7] AWS re:Invent 2017: Another Day, Another Billion Flows (NET405) https://www.youtube.com/watch?v=8gc2DgBqo9U
@@ -18,3 +21,6 @@
 1. [6] AWS re:Invent 2017: Deep Dive into the New Network Load Balancer (NET304) https://www.youtube.com/watch?v=z0FBGIT1Ub4
 1. [6] AWS re:Invent 2022 - Simplify your existing workforce access with IAM Identity Center (SEC207) https://www.youtube.com/watch?v=TvQN4OdR_0Y
 1. [5] AWS re:Invent 2017: How to Assess Your Organization's Readiness to Migrate at Scale (ENT211) https://www.youtube.com/watch?v=id-PY0GBHXA
+1. [5] AWS re:Invent 2017: Security Anti-Patterns: Mistakes to Avoid (FSV301) https://www.youtube.com/watch?v=tzJmE_Jlas0\
+1. [5] AWS re:Invent 2017: Learn to Build a Cloud-Scale WordPress Site That Can Keep Up wit (STG324) https://www.youtube.com/watch?v=dPdac4LL884
+
