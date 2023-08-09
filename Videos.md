@@ -9,6 +9,7 @@
 1. [8] AWS re:Inforce 2019: Managing Multi-Account AWS Environments Using AWS Organizations (FND314) https://www.youtube.com/watch?v=fxo67UeeN1A
 1. [8] AWS re:Invent 2017: Scaling Up to Your First 10 Million Users (ARC201) https://www.youtube.com/watch?v=w95murBkYmU
 1. [8] AWS re:Invent 2017: Models of Availability (ARC321) https://www.youtube.com/watch?v=xc_PZ5OPXcc
+1. [8] AWS re:Invent 2017: Disaster Recovery with AWS: Tiered Approaches to Balance Cost wi (ENT322) https://www.youtube.com/watch?v=a7EMou07hRc
 1. [7] AWS re:Inforce 2022 - AWS Identity and Access Management (IAM) deep dive (IAM301) https://www.youtube.com/watch?v=YMj33ToS8cI
 1. [7] AWS re:Invent 2022 - Multi-Region design patterns and best practices (ARC306) https://www.youtube.com/watch?v=ilgpzlE7Hds
 1. [7] AWS re:Invent 2017: Another Day, Another Billion Flows (NET405) https://www.youtube.com/watch?v=8gc2DgBqo9U
