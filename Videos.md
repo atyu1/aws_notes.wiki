@@ -26,4 +26,5 @@
 1. [5] AWS re:Invent 2017: How to Assess Your Organization's Readiness to Migrate at Scale (ENT211) https://www.youtube.com/watch?v=id-PY0GBHXA
 1. [5] AWS re:Invent 2017: Security Anti-Patterns: Mistakes to Avoid (FSV301) https://www.youtube.com/watch?v=tzJmE_Jlas0\
 1. [5] AWS re:Invent 2017: Learn to Build a Cloud-Scale WordPress Site That Can Keep Up wit (STG324) https://www.youtube.com/watch?v=dPdac4LL884
+1. [5] AWS re:Invent 2017: Moving to Containers: Building with Docker and Amazon ECS (CON310) https://www.youtube.com/watch?v=Qik9LBktjgs
 
